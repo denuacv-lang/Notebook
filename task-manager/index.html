@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+</head>
+<body>
+    <h1>Task Manager</h1>
+
+    <input type="text" id="title" placeholder="Назва задачі" maxlength="150">
+    <select id="priority">
+        <option value="low">Низький</option>
+        <option value="medium" selected>Середній</option>
+        <option value="high">Високий</option>
+    </select>
+    <input type="date" id="date">
+    <button id="add">Додати</button>
+
+    <p><input type="search" id="search" placeholder="Пошук"></p>
+
+    <p id="count"></p>
+    <ul id="list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
